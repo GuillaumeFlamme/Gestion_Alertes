@@ -1,0 +1,24 @@
+{
+  "alerts": [],
+  "defaults": {
+    "name": "Nouvelle alerte",
+    "active": true,
+    "trigger": "widgetClick",
+    "target": "",
+    "heading": "Information",
+    "message": "Votre message ici.",
+    "color": "#0b6e99",
+    "icon": "ℹ️",
+    "position": "bottom",
+    "frequency": "session",
+    "autoClose": false,
+    "minSeconds": 4,
+    "from": "",
+    "to": "",
+    "buttonText": "J’ai compris",
+    "checkboxText": "Ne plus afficher",
+    "size": "small",
+    "image": "",
+    "bgColor": "#ffffff"
+  }
+}

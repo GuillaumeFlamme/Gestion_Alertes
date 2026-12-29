@@ -1,0 +1,20 @@
+{
+  "name": "gestion-alertes",
+  "label": "Gestion des alertes",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Guillaume Flamme",
+  "description": "Programme les popups d’alerte de l’application.",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 40,
+    "height": 40
+  },
+  "properties": {}
+}
